@@ -1,0 +1,13 @@
+# J.A.R.V.I.S V2.0 - install with:  pip install -r requirements.txt
+PySide6>=6.6,<7
+psutil>=5.9
+requests>=2.31
+numpy>=1.26
+
+# Voice input (microphone + speech-to-text)
+sounddevice>=0.4.6
+SpeechRecognition>=3.10
+
+# Voice output (text-to-speech). edge-tts = natural online voices, pyttsx3 = offline Windows voices
+edge-tts>=6.1
+pyttsx3>=2.90

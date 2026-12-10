@@ -1,0 +1,146 @@
+/* J.A.R.V.I.S V2.0 theme. %TOKENS% are substituted at runtime by utils/theme.py */
+
+QWidget {
+    color: %TEXT%;
+    font-family: %FONT_BODY%;
+    font-size: %FS%;
+}
+QMainWindow, QStackedWidget, QScrollArea, QScrollArea > QWidget > QWidget {
+    background: transparent;
+}
+QLabel { background: transparent; }
+QToolTip {
+    background-color: #0a1a38; color: %TEXT%;
+    border: 1px solid %ACCENT%; padding: 4px 8px;
+}
+
+/* ---- label roles ------------------------------------------------------------- */
+QLabel[role="caption"]     { color: %DIM%; font-family: %FONT_UI%; font-size: %FS_SM%; }
+QLabel[role="caption"][tone="ok"]   { color: %GREEN%; }
+QLabel[role="caption"][tone="off"]  { color: %DIM%; }
+QLabel[role="caption"][tone="warn"] { color: %AMBER%; }
+QLabel[role="feature"]     { color: %TEXT%; font-family: %FONT_UI%; font-size: %FS_LG%; font-weight: 600; }
+QLabel[role="clock"]       { color: %TEXT%; font-family: %FONT_TITLE%; font-size: %FS_LG%; font-weight: bold; }
+QLabel[role="greet"]       { color: %TEXT%; font-family: %FONT_UI%; font-size: %FS_LG%; font-weight: bold; }
+QLabel[role="greet-sub"]   { color: %ACCENT%; font-family: %FONT_UI%; font-size: %FS%; }
+QLabel[role="voice-status"]{ color: %ACCENT%; font-family: %FONT_UI%; font-size: %FS%; font-style: italic; }
+QLabel[role="voice-status"][tone="light"]  { color: #bff3ff; }
+QLabel[role="voice-status"][tone="accent2"]{ color: #6aa6ff; }
+QLabel[role="voice-status"][tone="purple"] { color: %PURPLE%; }
+QLabel[role="voice-status"][tone="amber"]  { color: %AMBER%; }
+QLabel[role="voice-status"][tone="green"]  { color: %GREEN%; }
+QLabel[role="voice-status"][tone="red"]    { color: %RED%; }
+QLabel[role="recognised"]  { color: %TEXT%; font-family: %FONT_UI%; font-size: %FS_LG%; }
+QLabel[role="about-title"] { color: %TEXT%; font-family: %FONT_TITLE%; font-size: 26px; font-weight: bold; }
+QLabel[role="about-sub"]   { color: %ACCENT%; font-family: %FONT_UI%; font-size: %FS_LG%; }
+QLabel[role="bigmark"]     { color: %ACCENT%; font-family: %FONT_TITLE%; font-size: 90px; }
+
+/* ---- inputs ---------------------------------------------------------------------- */
+QLineEdit {
+    background: rgba(2, 8, 22, 190);
+    border: 1px solid rgba(%ACCENT_RGB%, 150);
+    border-radius: 6px;
+    padding: 6px 10px;
+    selection-background-color: %ACCENT2%;
+    font-family: %FONT_UI%;
+    font-size: %FS_LG%;
+}
+QLineEdit:focus { border: 1px solid %ACCENT%; background: rgba(4, 16, 40, 220); }
+QLineEdit:read-only { color: %DIM%; }
+
+QComboBox {
+    background: rgba(2, 8, 22, 200);
+    border: 1px solid rgba(%ACCENT_RGB%, 150);
+    border-radius: 6px;
+    padding: 5px 10px;
+    min-height: 22px;
+    font-family: %FONT_UI%;
+    font-size: %FS%;
+}
+QComboBox:hover, QComboBox:focus { border: 1px solid %ACCENT%; }
+QComboBox::drop-down { border: none; width: 24px; }
+QComboBox::down-arrow {
+    width: 0; height: 0;
+    border-left: 5px solid transparent; border-right: 5px solid transparent;
+    border-top: 6px solid %ACCENT%; margin-right: 8px;
+}
+QComboBox QAbstractItemView {
+    background: #051227; color: %TEXT%;
+    border: 1px solid %ACCENT%;
+    selection-background-color: %ACCENT2%;
+    outline: 0;
+}
+
+QCheckBox { spacing: 10px; font-family: %FONT_UI%; font-size: %FS%; }
+QCheckBox::indicator {
+    width: 18px; height: 18px; border-radius: 4px;
+    border: 1px solid %ACCENT%; background: rgba(2, 8, 22, 200);
+}
+QCheckBox::indicator:checked { background: %ACCENT%; image: none; }
+QCheckBox::indicator:disabled { border-color: %DIM%; }
+
+QSlider::groove:horizontal { height: 4px; background: rgba(%ACCENT_RGB%, 60); border-radius: 2px; }
+QSlider::sub-page:horizontal { background: %ACCENT%; border-radius: 2px; }
+QSlider::handle:horizontal {
+    width: 16px; height: 16px; margin: -7px 0; border-radius: 8px;
+    background: %TEXT%; border: 2px solid %ACCENT%;
+}
+
+/* ---- buttons --------------------------------------------------------------------------- */
+QPushButton {
+    background: rgba(%ACCENT_RGB%, 40);
+    border: 1px solid %ACCENT%;
+    border-radius: 6px;
+    padding: 7px 16px;
+    font-family: %FONT_UI%;
+    font-size: %FS%;
+    font-weight: 600;
+}
+QPushButton:hover   { background: rgba(%ACCENT_RGB%, 90); }
+QPushButton:pressed { background: rgba(%ACCENT_RGB%, 140); }
+QPushButton:disabled { color: %DIM%; border-color: rgba(%ACCENT_RGB%, 60); background: rgba(%ACCENT_RGB%, 15); }
+QPushButton[variant="primary"] { background: %ACCENT2%; }
+QPushButton[variant="primary"]:hover { background: %ACCENT%; color: #021024; }
+QPushButton[variant="ghost"] { background: transparent; }
+QPushButton[variant="ghost"]:hover { background: rgba(%ACCENT_RGB%, 50); }
+
+/* ---- lists / text views ------------------------------------------------------------------ */
+QListWidget, QTextBrowser {
+    background: rgba(2, 8, 22, 150);
+    border: 1px solid rgba(%ACCENT_RGB%, 90);
+    border-radius: 6px;
+    padding: 4px;
+    font-family: %FONT_UI%;
+    font-size: %FS%;
+}
+QListWidget::item { padding: 7px 8px; border-radius: 4px; }
+QListWidget::item:hover { background: rgba(%ACCENT_RGB%, 40); }
+QListWidget::item:selected { background: %ACCENT2%; color: %TEXT%; }
+
+/* ---- scrollbars -------------------------------------------------------------------------------- */
+QScrollBar:vertical { background: transparent; width: 9px; margin: 2px; }
+QScrollBar::handle:vertical { background: rgba(%ACCENT_RGB%, 140); border-radius: 4px; min-height: 28px; }
+QScrollBar::handle:vertical:hover { background: %ACCENT%; }
+QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical { height: 0; }
+QScrollBar::add-page:vertical, QScrollBar::sub-page:vertical { background: transparent; }
+QScrollBar:horizontal { background: transparent; height: 9px; margin: 2px; }
+QScrollBar::handle:horizontal { background: rgba(%ACCENT_RGB%, 140); border-radius: 4px; min-width: 28px; }
+QScrollBar::add-line:horizontal, QScrollBar::sub-line:horizontal { width: 0; }
+
+/* ---- menus / dialogs ------------------------------------------------------------------------------ */
+QMenu {
+    background: #051227; color: %TEXT%;
+    border: 1px solid %ACCENT%; padding: 4px;
+    font-family: %FONT_UI%; font-size: %FS%;
+}
+QMenu::item { padding: 7px 22px; border-radius: 4px; }
+QMenu::item:selected { background: %ACCENT2%; }
+QMenu::separator { height: 1px; background: rgba(%ACCENT_RGB%, 80); margin: 4px 8px; }
+
+QMessageBox, QDialog { background: #051227; }
+QMessageBox QLabel { color: %TEXT%; font-size: %FS_LG%; }
+
+/* ---- Assets page ---- */
+QFrame[role="asset-row"] { background: rgba(%ACCENT_RGB%, 16); border: 1px solid rgba(%ACCENT_RGB%, 70); border-radius: 6px; }
+QLabel[role="asset-title"] { color: %TEXT%; font-family: %FONT_UI%; font-size: %FS%; font-weight: bold; background: transparent; }
+QLabel[role="asset-section"] { color: %ACCENT%; font-family: %FONT_TITLE%; font-size: %FS_LG%; font-weight: bold; background: transparent; }

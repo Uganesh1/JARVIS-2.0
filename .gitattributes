@@ -1,0 +1,18 @@
+# Normalise line endings; keep Windows scripts as CRLF
+* text=auto
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.iss text eol=crlf
+*.py text eol=lf
+*.qss text eol=lf
+*.md text eol=lf
+
+# Binary assets (never touched by line-ending conversion)
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.wav binary
+*.ttf binary
+*.otf binary

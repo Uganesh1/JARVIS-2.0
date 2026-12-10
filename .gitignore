@@ -1,0 +1,50 @@
+# ---------------------------------------------------------------------------
+# J.A.R.V.I.S 2.0
+# NOTE: assets/ and fonts/ are deliberately NOT ignored: they belong in the repository.
+# ---------------------------------------------------------------------------
+
+# Secrets and personal data: NEVER commit these
+.env
+.env.*
+!.env.example
+settings.ini
+logs/
+*.log
+asset_backup/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+.python-version
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Build output (created by build_exe.bat)
+build/
+dist/
+installer_output/
+*.exe
+*.msi
+
+# Temporary files
+*.part
+*.tmp
+*.bak
+*.swp
+*~
+
+# Editors and OS
+.vscode/
+.idea/
+*.code-workspace
+.DS_Store
+Thumbs.db
+desktop.ini
