@@ -13,6 +13,7 @@
 <img src="https://img.shields.io/badge/UI-PySide6%20(Qt%206)-41CD52?style=for-the-badge&logo=qt&logoColor=white" alt="PySide6"/>
 <img src="https://img.shields.io/badge/AI-Gemini%20%2B%20Grok-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini and Grok"/>
 <img src="https://img.shields.io/badge/License-MIT-00E5FF?style=for-the-badge" alt="MIT"/>
+<img src="https://hits.sh/github.com/Uganesh1/JARVIS-2.0.svg?style=for-the-badge&label=Visitors&color=00e5ff&labelColor=020b1f" alt="Visitors"/>
 
 <br/><br/>
 
